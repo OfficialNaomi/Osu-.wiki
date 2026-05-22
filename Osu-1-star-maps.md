@@ -27,7 +27,7 @@ These maps feature clean, unyielding tempos with zero visual clutter. They act e
 ### 2. [[Snap Aim | 🎯 Element 2: Branches (Geometric Aim)]]
 This element focuses on moving your cursor cleanly from one static point to another, coming to a deliberate, absolute stop right on top of the note. These maps use wider spacing and classic geometric shapes like triangles and straight lines to teach your hands how to find their positioning without trailing or drifting.
 
-*   **[Giga - CH4NGE feat. KAFU [E4SY]](https://osu.ppy.sh/beatmapsets/1605101#/3279141) (1.79★ | 115 BPM)** — Clean, sharp angular lines that encourage crisp hand movements. [🎥]()
+*   **[Giga - CH4NGE feat. KAFU [E4SY]](https://osu.ppy.sh/beatmapsets/1826534#osu/3758329) (1.79★ | 115 BPM)** — Clean, sharp angular lines that encourage crisp hand movements. [🎥]()
 *   **[REOL - YoiYoi Kokon](https://osu.ppy.sh/beatmapsets/432215#/932032) (1.82★ | 150 BPM)** — Dynamic, bouncy placements that gently extend your reach across the screen. [🎥]()
 *   **[ClariS - Hitorigoto -TV MIX-](https://osu.ppy.sh/beatmapsets/509341#/1111092) (1.86★ | 165 BPM)** — Clear triangular jump patterns to build reliable muscle memory. [🎥]()
 *   **[ShinRa-Bansho - Miko-sama no Aburaage disco](https://osu.ppy.sh/beatmapsets/888887#/1857981) (1.89★ | 169 BPM)** — Broad patterns that use the entire playfield, demanding intentional placement. [🎥]()
