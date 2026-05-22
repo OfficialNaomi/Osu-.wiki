@@ -2,7 +2,7 @@
 
 Welcome! If you are here from the YouTube channel, this is the master directory for the 1-star map collection. 
 
-Instead of just mindlessly scrolling through random easy maps, this project breaks down the absolute baseline fundamentals of *osu!* into five distinct skill folders. Master these, and you will have a great foundation for 2★ maps will feel ten times smoother. 
+Instead of just mindlessly scrolling through random easy maps, this project breaks down the absolute baseline fundamentals of *osu!* into five distinct skill folders. Master these, and you will have a great foundation for 2★ maps. 
 
 ---
 
