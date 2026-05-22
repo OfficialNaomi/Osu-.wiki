@@ -2,7 +2,7 @@
 
 Welcome to the master directory. If you found your way here from the YouTube channel, this is where we return to the baseline. 
 
-Instead of just mindlessly scrolling through random easy maps, this project breaks down the absolute baseline fundamentals of *osu!* into five distinct elements. When I first started playing, I used to just jump straight into the most difficult maps I could find, using NoFail to bruteforce my way through until I started hitting circles. But eventually, I realized thanks to some kind people, instead of rushing to grow as fast as possible, taking the time to master the absolute basics helps your skill develop naturally and deeply.
+Instead of just mindlessly scrolling through random easy maps, this project breaks down the absolute baseline fundamentals of *osu!* into five distinct elements. When I first started playing, I used to jump straight into the most difficult maps I could find, using NoFail to bruteforce my way through until I started hitting circles. Eventually, thanks to some kind people, I realized that the foundation never stops building. Instead of rushing to grow as fast as possible, taking the time to master the absolute basics helps your skill develop naturally and deeply.
 
 This collection organizes our baseline into five distinct categories. Master these, and you will have a great, organic foundation for 2★ maps and beyond.
 
