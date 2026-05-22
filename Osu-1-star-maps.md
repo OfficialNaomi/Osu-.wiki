@@ -43,8 +43,8 @@ Where branches are sharp and sudden, water is smooth and continuous. This elemen
 *   **[Meng Wei Dong - Da Feng Che (Remix)](https://osu.ppy.sh/beatmapsets/2396698#osu/5197778) (1.63★ | 151 BPM)** — Rolling, creative circular sliders that teach you how to follow curved paths. [🎥]()
 *   **[Carly Rae Jepsen - I Really Like You](https://osu.ppy.sh/beatmapsets/326748#/862001) (1.74★ | 120 BPM)** — Fluid pop phrasing that favors steady tracking over sudden jumps. [🎥]()
 *   **[cYsmix - Escapism](https://osu.ppy.sh/beatmapsets/801862#osu/1722270) (1.52★)** & **[Maniac](https://osu.ppy.sh/beatmapsets/2266663#/4836680) (1.65★)** — Pristine, textbook slider mapping to master tracking slider ticks smoothly. [🎥]()
-*   **[Carly Rae Jepsen - Call Me Maybe](https://osu.ppy.sh/beatmapsets/56071#osu/172736) (1.61★)** — Intuitive pop flow that lines up perfectly with the natural cadence of the vocals. [🎥]()
-*   **[eufonius - Kimi ni Aeta kara [Sellenite's Easy]](https://osu.ppy.sh/beatmapsets/716719#/1726559) (1.59★ | 85 BPM)** — Calm, elongated slider tracks that develop consistent pacing control. [🎥]()
+*   **[Carly Rae Jepsen - Call Me Maybe Nightcore](https://osu.ppy.sh/beatmapsets/56071#osu/172736) (1.61★)** — Intuitive pop flow that lines up perfectly with the natural cadence of the vocals. [🎥]()
+*   **[eufonius - Kimi ni Aeta kara [Sellenite's Easy]](https://osu.ppy.sh/beatmapsets/180915#osu/440933) (1.58★ | 85 BPM)** — Calm, elongated slider tracks that develop consistent pacing control. [🎥]()
 
 ---
 
