@@ -15,7 +15,7 @@ These maps feature clean, unyielding tempos with zero visual clutter. They act e
 
 *   **[xi - FREEDOM DiVE [Asteroid]](https://osu.ppy.sh/beatmapsets/147210#osu/750791) (1.41★ | 222 BPM)** — A high-speed precision metronome to test your internal tempo. [🎥]()
 *   **[Niko - Night of Fire](https://osu.ppy.sh/beatmapsets/1077794#/2255355) (1.69★ | 156 BPM)** — Unforgiving Eurobeat pacing that leaves no room for hesitation. [🎥]()
-*   **[dj TAKA - quaver [Akitoshi's Beginner]](https://osu.ppy.sh/beatmapsets/873811#/1854032)** (1.39★ | 186 BPM) — Energetic tempo that lets you practice moving quickly with comfortable room for error. [🎥]()
+*   **[dj TAKA - quaver [Akitoshi's Beginner]](https://osu.ppy.sh/beatmapsets/873811#/1854032)** (1.38★ | 186 BPM) — Energetic tempo that lets you practice moving quickly with comfortable room for error. [🎥]()
 *   **[AcesToAces - Memory Lane](https://osu.ppy.sh/beatmapsets/888887#osu/1857981) (1.67★ | 128 BPM)** — A steady, bouncy electronic pulse for consistent timing. [🎥]()
 *   **[Brad Breeck - Gravity Falls Theme](https://osu.ppy.sh/beatmapsets/293039#osu/659730) (1.84★ | 165.8 BPM)** — A short, intuitive rhythm sprint that relies on your natural musical memory. [🎥]()
 *   **[Cass2 - Gravity Falls Theme 18 Bit](https://osu.ppy.sh/beatmapsets/748072#/1666068) (1.91★ | 165 BPM)** — Another crisp acoustic timing run with a fresh layout. [🎥]()
