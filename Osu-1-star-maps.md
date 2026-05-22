@@ -77,9 +77,6 @@ Finger control keeps our hands versatile and free. Instead of mindlessly mashing
 ---
 
 ## 📈 The Horizon (The Goal Showcase)
-When you have spent enough time tending to the field and these habits become completely natural, you will feel the ground shift. These 3★ maps are the milestone benchmarks from our videos to see how deep your roots have grown:
-*   [Carpool Tunnel - Better Now [Hard] (3.30★)](https://osu.ppy.sh/beatmapsets/645502#/1367845)
-*   [Nakanoke no Itsutsugo - Gotoubun no Kiseki (Movie Ver.) [Hard] (3.31★)](https://osu.ppy.sh/beatmapsets/484282#/1033077)
-*   [Bridgit Mendler - Determinate (Nightcore & Cut Ver.) [Amats' Hard] (3.35★)](https://osu.ppy.sh/beatmapsets/466647#/998643)
+Not defined will come up with what I want to write here later
 
-> Take your time, lean into the process, and let yourself grow. The field is endless. 🚀
+> Take your time, lean into the process, and let yourself grow. The vectorspace is unfinit. 🚀
