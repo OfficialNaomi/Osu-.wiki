@@ -53,7 +53,7 @@ Reading is about visual stillness. These maps feature a low Approach Rate (AR), 
 
 *   **[A-Lin - Gei Wo Yi Ge Li You Wang Ji [Normal]](https://osu.ppy.sh/beatmapsets/645502#osu/1379327) (1.18★ | AR3.5)** — A slow, heavy ballad that trains you to wait for the exact moment of impact. [🎥]()
 *   **[tomppabeats - the girl next door [easy]](https://osu.ppy.sh/beatmapsets/484282#osu/1033077) (1.22★ | AR3)** — A relaxed lo-fi space where objects stack up visually, forcing you to filter out distractions. [🎥]()
-*   **[Natsume Itsuki - Miniascape [Easy]](https://osu.ppy.sh/beatmapsets/2256815#/4804518) (1.25★ | AR1)** — An incredibly rare AR1 interface. Circles linger on the screen forever, making it the ultimate test of visual patience. [🎥]()
+*   **[Natsume Itsuki - Miniascape [Easy]](https://osu.ppy.sh/beatmapsets/1509856#osu/3142648) (1.24★ | AR1)** — An incredibly rare AR1 interface. Circles linger on the screen forever, making it the ultimate test of visual patience. [🎥]()
 *   **[Reol - Syrup [Eternal Honesty]](https://osu.ppy.sh/beatmapsets/2396698#/5197778) (1.38★ | AR3)** — Deep, atmospheric rhythm density that punishes premature clicking. [🎥]()
 *   **[Yuaru - Asu no Yozora Shoukaihan](https://osu.ppy.sh/beatmapsets/661483#/1409523) (1.86★ | AR3)** — A striking contrast. A high 185 BPM rock song constrained into a low AR3 density, creating a true visual reading challenge. [🎥]()
 
@@ -62,7 +62,7 @@ Reading is about visual stillness. These maps feature a low Approach Rate (AR), 
 ### 5. [[Finger Control | ⌨️ Element 5: Wind (Finger Control & Alternating)]]
 Finger control keeps our hands versatile and free. Instead of mindlessly mashing a single key, this element introduces unexpected pauses, off-beats, and strict timing windows (high OD). This teaches your fingers how to cooperate smoothly, adapt to shifts in melody, and prevent hand locking.
 
-*   **[Natsume Itsuki - Miniascape [Normal]](https://osu.ppy.sh/beatmapsets/2256815#/4804518) (1.64★ | OD4.5)** — Features an exceptionally strict timing window. A beautiful, unyielding check on your physical accuracy. [🎥]()
+*   **[Natsume Itsuki - Miniascape [Normal]](https://osu.ppy.sh/beatmapsets/1509856#osu/3142648) (1.64★ | OD4.5)** — Features an exceptionally strict timing window. A beautiful, unyielding check on your physical accuracy. [🎥]()
 *   **[Joji - Glimpse of Us](https://osu.ppy.sh/beatmapsets/1509856#/3137229) (1.65★ | 85 BPM)** — A triplet-heavy piano ballad that requires expressive, deliberate pauses in your tapping. [🎥]()
 *   **[Zedd, Grey - Adrenaline](https://osu.ppy.sh/beatmapsets/1786642#/3670300) (1.68★ | 128 BPM)** — Syncopated electronic rhythms that teach your fingers how to strike confidently on the upbeats. [🎥]()
 *   **[Hello Sleepwalkers - Goya no Machiawase](https://osu.ppy.sh/beatmapsets/1826534#/3758329) (1.9★ | 189 BPM)** — Intricate rock instrumentation that trains you to shift your tapping focus between the guitar and drum layers. [🎥]()
