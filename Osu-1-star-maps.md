@@ -51,7 +51,7 @@ Where branches are sharp and sudden, water is smooth and continuous. This elemen
 ### 4. [[Visual Reading | 👁️ Element 4: Light (Reading & Vision Patience)]]
 Reading is about visual stillness. These maps feature a low Approach Rate (AR), meaning the circles appear long before you need to click them and sit on the screen together. This tests your patience, forcing your eyes to actually look at the sequence numbers and map paths rather than reacting blindly to a closing ring.
 
-*   **[A-Lin - Gei Wo Yi Ge Li You Wang Ji [Normal]](https://osu.ppy.sh/beatmapsets/2252613#/4944687) (1.18★ | AR3.5)** — A slow, heavy ballad that trains you to wait for the exact moment of impact. [🎥]()
+*   **[A-Lin - Gei Wo Yi Ge Li You Wang Ji [Normal]](https://osu.ppy.sh/beatmapsets/645502#osu/1379327) (1.18★ | AR3.5)** — A slow, heavy ballad that trains you to wait for the exact moment of impact. [🎥]()
 *   **[tomppabeats - the girl next door [easy]](https://osu.ppy.sh/beatmapsets/2195963#/4646816) (1.23★ | AR3)** — A relaxed lo-fi space where objects stack up visually, forcing you to filter out distractions. [🎥]()
 *   **[Natsume Itsuki - Miniascape [Easy]](https://osu.ppy.sh/beatmapsets/2256815#/4804518) (1.25★ | AR1)** — An incredibly rare AR1 interface. Circles linger on the screen forever, making it the ultimate test of visual patience. [🎥]()
 *   **[Reol - Syrup [Eternal Honesty]](https://osu.ppy.sh/beatmapsets/2396698#/5197778) (1.38★ | AR3)** — Deep, atmospheric rhythm density that punishes premature clicking. [🎥]()
