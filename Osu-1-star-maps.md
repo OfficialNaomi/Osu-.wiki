@@ -38,11 +38,11 @@ This element focuses on moving your cursor cleanly from one static point to anot
 ### 3. [[Slider Tracking | 🌊 Element 3: Water (Flow Aim & Sliders)]]
 Where branches are sharp and sudden, water is smooth and continuous. This element trains your flow aim through long, winding sliders. It forces you to keep your hand moving at a steady, unhurried velocity without jerking the cursor or letting go of your tapping key early.
 
-*   **Hanazawa Kana - [Ashita Kuru Hi](https://osu.ppy.sh/beatmapsets/24566#osu/83472) (1.17★ | 55 BPM)** — A glacial, beautiful pace that forces you to glide your hand slowly and patiently. [🎥]()
+*   **[Hanazawa Kana - Ashita Kuru Hi](https://osu.ppy.sh/beatmapsets/24566#osu/83472) (1.17★ | 55 BPM)** — A glacial, beautiful pace that forces you to glide your hand slowly and patiently. [🎥]()
 *   **[Lamp - For Lovers [sapphic normal]](https://osu.ppy.sh/beatmapsets/2256815#osu/4804518) (1.62★ | 44.35 BPM)** — Soft Bossa Nova phrasing that requires smooth, unhurried trailing control. [🎥]()
 *   **[Meng Wei Dong - Da Feng Che (Remix)](https://osu.ppy.sh/beatmapsets/2396698#osu/5197778) (1.63★ | 151 BPM)** — Rolling, creative circular sliders that teach you how to follow curved paths. [🎥]()
 *   **[Carly Rae Jepsen - I Really Like You](https://osu.ppy.sh/beatmapsets/326748#/862001) (1.74★ | 120 BPM)** — Fluid pop phrasing that favors steady tracking over sudden jumps. [🎥]()
-*   **[cYsmix - Escapism](https://osu.ppy.sh/beatmapsets/801862#osu/1722270) (1.52★)** & **[Maniac](https://osu.ppy.sh/beatmapsets/2266663#/4836680) (1.65★)** — Pristine, textbook slider mapping to master tracking slider ticks smoothly. [🎥]()
+*   **[cYsmix - Escapism](https://osu.ppy.sh/beatmapsets/801862#osu/1722270) (1.52★)** & **[Maniac](https://osu.ppy.sh/beatmapsets/361175#osu/794153) (1.65★)** — Pristine, textbook slider mapping to master tracking slider ticks smoothly. [🎥]()
 *   **[Carly Rae Jepsen - Call Me Maybe Nightcore](https://osu.ppy.sh/beatmapsets/56071#osu/172736) (1.61★)** — Intuitive pop flow that lines up perfectly with the natural cadence of the vocals. [🎥]()
 *   **[eufonius - Kimi ni Aeta kara [Sellenite's Easy]](https://osu.ppy.sh/beatmapsets/180915#osu/440933) (1.58★ | 85 BPM)** — Calm, elongated slider tracks that develop consistent pacing control. [🎥]()
 
