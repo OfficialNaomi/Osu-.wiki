@@ -29,7 +29,7 @@ This element focuses on moving your cursor cleanly from one static point to anot
 
 *   **[Giga - CH4NGE feat. KAFU [E4SY]](https://osu.ppy.sh/beatmapsets/1826534#osu/3758329) (1.79★ | 115 BPM)** — Clean, sharp angular lines that encourage crisp hand movements. [🎥]()
 *   **[REOL - YoiYoi Kokon](https://osu.ppy.sh/beatmapsets/509341#osu/1111092) (1.81★ | 150 BPM)** — Dynamic, bouncy placements that gently extend your reach across the screen. [🎥]()
-*   **[ClariS - Hitorigoto -TV MIX-](https://osu.ppy.sh/beatmapsets/509341#/1111092) (1.86★ | 165 BPM)** — Clear triangular jump patterns to build reliable muscle memory. [🎥]()
+*   **[ClariS - Hitorigoto -TV MIX-](https://osu.ppy.sh/beatmapsets/596704#osu/1262271) (1.85★ | 165 BPM)** — Clear triangular jump patterns to build reliable muscle memory. [🎥]()
 *   **[ShinRa-Bansho - Miko-sama no Aburaage disco](https://osu.ppy.sh/beatmapsets/888887#/1857981) (1.89★ | 169 BPM)** — Broad patterns that use the entire playfield, demanding intentional placement. [🎥]()
 *   **[DIAMOND DUST - VOID [Harumi's Normal]](https://osu.ppy.sh/beatmapsets/2399422#/5200727) (1.99★ | 135 BPM)** — Pushing the outer edges of 1-star spacing to transition safely into wider aim. [🎥]()
 
