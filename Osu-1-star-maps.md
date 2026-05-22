@@ -71,7 +71,7 @@ Finger control keeps our hands versatile and free. Instead of mindlessly mashing
 *   **[DIALOGUE+ - Jinsei Easy? [LV.1 Winnie's Easy]](https://osu.ppy.sh/beatmapsets/1507979#osu/3130107) (1.88★ | 138 BPM)** — Playful off-beat transitions that force dynamic, conscious finger adjustments. [🎥]()
 *   **[Cass2 - Gravity Falls Theme Song - 16 Bit Mix [Normal]](https://osu.ppy.sh/beatmapsets/748072#/1666068) (1.92★ | AR5 | OD4)** — High star rating sprint with a brisk approach rate and an tight timing window. [🎥]()
 *   **[philo - Sensei ni Itchao [Easy]](https://osu.ppy.sh/beatmapsets/1797787#osu/3685218) (1.53★)** — Unconventional phrasing designed to disrupt routine clicking habits. [🎥]()
-*   **[HOYO-MiX feat. Robin - Had I Not Seen the Sun](https://osu.ppy.sh/beatmapsets/2244748#/4779301) (1.97★)** — Lyrical slow sections that require deep, intentional hand coordination. [🎥]()
+*   **[HOYO-MiX feat. Robin - Had I Not Seen the Sun](https://osu.ppy.sh/beatmapsets/2304116#osu/5049434) (1.96★)** — Lyrical slow sections that require deep, intentional hand coordination. [🎥]()
 *   **[Home Made Kazoku - Nagareboshi ~Shooting Star~](https://osu.ppy.sh/beatmapsets/466647#/998643) (1.54★)** — A rhythmic hip-hop groove that naturally breaks up monotonous single-tapping repetition. [🎥]()
 
 ---
