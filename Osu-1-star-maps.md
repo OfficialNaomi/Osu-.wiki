@@ -20,7 +20,7 @@ These maps feature clean, unyielding tempos with zero visual clutter. They act e
 *   **[Brad Breeck - Gravity Falls Theme](https://osu.ppy.sh/beatmapsets/293039#osu/659730) (1.84★ | 165.8 BPM)** — A short, intuitive rhythm sprint that relies on your natural musical memory. [🎥]()
 *   **[Cass2 - Gravity Falls Theme 18 Bit](https://osu.ppy.sh/beatmapsets/748072#/1666068) (1.91★ | 165 BPM)** — Another crisp acoustic timing run with a fresh layout. [🎥]()
 *   **[Hechizeros Band x Koji Kondo - El Sonidito](https://osu.ppy.sh/beatmapsets/2253247#osu/4794296) (1.93★ | 187.5 BPM)** — High-speed rhythmic stability that tests how calm you can stay when the tempo rises. [🎥]()
-*   **[HoneyWorks - google Zukuyo](https://osu.ppy.sh/beatmapsets/351280#osu/777702) (1.98★ | 180 BPM)** — Relentless, driving J-Pop drum patterns. [🎥]()
+*   **[HoneyWorks - Akatsuki Zukuyo](https://osu.ppy.sh/beatmapsets/351280#osu/777702) (1.97★ | 180 BPM)** — Relentless, driving J-Pop drum patterns. [🎥]()
 
 ---
 
