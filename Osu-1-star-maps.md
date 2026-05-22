@@ -1,4 +1,4 @@
-# 🌱 Official Naomi's Endless Foundation: The 1-Star Map Pack 🌱
+# 🌱 Official Naomi's: The 1-Star Map Pack 🌱
 
 Welcome to the master directory. If you found your way here from the YouTube channel, this is where we return to the baseline. 
 
