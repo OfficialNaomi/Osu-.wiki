@@ -20,7 +20,7 @@ These maps feature clean, unyielding tempos with zero visual clutter. They act e
 *   **[Brad Breeck - Gravity Falls Theme](https://osu.ppy.sh/beatmapsets/1797787#/3685218) (1.84★ | 165.8 BPM)** — A short, intuitive rhythm sprint that relies on your natural musical memory. [🎥]()
 *   **[Brad Breeck - Gravity Falls Theme (Variation)](https://osu.ppy.sh/beatmapsets/748072#/1666068) (1.39★ | 165 BPM)** — Another crisp acoustic timing run with a fresh layout. [🎥]()
 *   **[Hechizeros Band x Koji Kondo - El Sonidito](https://osu.ppy.sh/beatmapsets/143244#/356403) (1.93★ | 187.5 BPM)** — High-speed rhythmic stability that tests how calm you can stay when the tempo rises. [🎥]()
-*   **[HoneyWorks - google Zukuyo](https://osu.ppy.sh/beatmapsets/1507979#/3130107) (1.98★ | 180 BPM)** — Relentless, driving J-Pop drum patterns. [🎥]()
+*   **[HoneyWorks - google Zukuyo](https://osu.ppy.sh/beatmapsets/351280#/777702) (1.98★ | 180 BPM)** — Relentless, driving J-Pop drum patterns. [🎥]()
 
 ---
 
@@ -43,7 +43,7 @@ Where branches are sharp and sudden, water is smooth and continuous. This elemen
 *   **[Meng Wei Dong - Da Feng Che (Remix)](https://osu.ppy.sh/beatmapsets/251391#/581819) (1.64★ | 151 BPM)** — Rolling, creative circular sliders that teach you how to follow curved paths. [🎥]()
 *   **[Carly Rae Jepsen - I Really Like You](https://osu.ppy.sh/beatmapsets/293039#/659730) (1.74★ | 120 BPM)** — Fluid pop phrasing that favors steady tracking over sudden jumps. [🎥]()
 *   **[cYsmix - Escapism](https://osu.ppy.sh/beatmapsets/384772#/841587) (1.52★)** & **[Maniac](https://osu.ppy.sh/beatmapsets/2266663#/4836680) (1.65★)** — Pristine, textbook slider mapping to master tracking slider ticks smoothly. [🎥]()
-*   **[Carly Rae Jepsen - Call Me Maybe](https://osu.ppy.sh/beatmapsets/351280#/777702) (1.2★)** — Intuitive pop flow that lines up perfectly with the natural cadence of the vocals. [🎥]()
+*   **[Carly Rae Jepsen - Call Me Maybe](https://osu.ppy.sh/beatmapsets/1507979#/3130107) (1.2★)** — Intuitive pop flow that lines up perfectly with the natural cadence of the vocals. [🎥]()
 *   **[cYsmix - Peer Gynt](https://osu.ppy.sh/beatmapsets/147210#/750791) (1.3★)** — Pure electronic tracking loops designed for frictionless cursor movement. [🎥]()
 
 ---
