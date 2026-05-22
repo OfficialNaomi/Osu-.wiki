@@ -54,7 +54,7 @@ Reading is about visual stillness. These maps feature a low Approach Rate (AR), 
 *   **[A-Lin - Gei Wo Yi Ge Li You Wang Ji [Normal]](https://osu.ppy.sh/beatmapsets/645502#osu/1379327) (1.18★ | AR3.5)** — A slow, heavy ballad that trains you to wait for the exact moment of impact. [🎥]()
 *   **[tomppabeats - the girl next door [easy]](https://osu.ppy.sh/beatmapsets/484282#osu/1033077) (1.22★ | AR3)** — A relaxed lo-fi space where objects stack up visually, forcing you to filter out distractions. [🎥]()
 *   **[Natsume Itsuki - Miniascape [Easy]](https://osu.ppy.sh/beatmapsets/1509856#osu/3142648) (1.24★ | AR1)** — An incredibly rare AR1 interface. Circles linger on the screen forever, making it the ultimate test of visual patience. [🎥]()
-*   **[Reol - Syrup [Eternal Honesty]](https://osu.ppy.sh/beatmapsets/2396698#/5197778) (1.38★ | AR3)** — Deep, atmospheric rhythm density that punishes premature clicking. [🎥]()
+*   **[Reol - Syrup [Eternal Honesty]](https://osu.ppy.sh/beatmapsets/466647#osu/998643) (1.38★ | AR3)** — Deep, atmospheric rhythm density that punishes premature clicking. [🎥]()
 *   **[Yuaru - Asu no Yozora Shoukaihan](https://osu.ppy.sh/beatmapsets/661483#/1409523) (1.86★ | AR3)** — A striking contrast. A high 185 BPM rock song constrained into a low AR3 density, creating a true visual reading challenge. [🎥]()
 
 ---
