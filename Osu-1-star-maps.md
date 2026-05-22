@@ -39,7 +39,7 @@ This element focuses on moving your cursor cleanly from one static point to anot
 Where branches are sharp and sudden, water is smooth and continuous. This element trains your flow aim through long, winding sliders. It forces you to keep your hand moving at a steady, unhurried velocity without jerking the cursor or letting go of your tapping key early.
 
 *   **Hanazawa Kana - [Ashita Kuru Hi](https://osu.ppy.sh/beatmapsets/24566#osu/83472) (1.17★ | 55 BPM)** — A glacial, beautiful pace that forces you to glide your hand slowly and patiently. [🎥]()
-*   **[Lamp - For Lovers [sapphic normal]](https://osu.ppy.sh/beatmapsets/2008013#/4183319) (1.63★ | 44.35 BPM)** — Soft Bossa Nova phrasing that requires smooth, unhurried trailing control. [🎥]()
+*   **[Lamp - For Lovers [sapphic normal]](https://osu.ppy.sh/beatmapsets/2256815#osu/4804518) (1.62★ | 44.35 BPM)** — Soft Bossa Nova phrasing that requires smooth, unhurried trailing control. [🎥]()
 *   **[Meng Wei Dong - Da Feng Che (Remix)](https://osu.ppy.sh/beatmapsets/251391#/581819) (1.64★ | 151 BPM)** — Rolling, creative circular sliders that teach you how to follow curved paths. [🎥]()
 *   **[Carly Rae Jepsen - I Really Like You](https://osu.ppy.sh/beatmapsets/326748#/862001) (1.74★ | 120 BPM)** — Fluid pop phrasing that favors steady tracking over sudden jumps. [🎥]()
 *   **[cYsmix - Escapism](https://osu.ppy.sh/beatmapsets/384772#/841587) (1.52★)** & **[Maniac](https://osu.ppy.sh/beatmapsets/2266663#/4836680) (1.65★)** — Pristine, textbook slider mapping to master tracking slider ticks smoothly. [🎥]()
