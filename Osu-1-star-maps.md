@@ -1,10 +1,10 @@
 # 🌱 Official Naomi's Endless Foundation: The 1-Star Map Pack 🌱
 
-Welcome to the field. If you found your way here from the YouTube channel, this is where we return to the baseline. 
+Welcome to the master directory. If you found your way here from the YouTube channel, this is where we return to the baseline. 
 
-For three years, I tried to bruteforce *osu!* by chasing the hardest maps with NoFail on, trying to build high castles in my head before I even knew how to stand. But castles are fragile, and trying to grow too fast makes us forget our roots. Now, I realize that the foundation never stops building. Everything is a foundation. Instead of towers, we are planting an endless field of flowers and trees—taking the time to cultivate the absolute basics so our skill can grow naturally and deeply.
+Instead of just mindlessly scrolling through random easy maps, this project breaks down the absolute baseline fundamentals of *osu!* into five distinct elements. When I first started playing, I used to just jump straight into the most difficult maps I could find, using NoFail to bruteforce my way through until I started hitting circles. But eventually, I realized that the foundation never stops building. Everything is a foundation. Instead of rushing to grow as fast as possible, taking the time to master the absolute basics helps your skill develop naturally and deeply.
 
-This collection breaks down our baseline into five distinct elements of our ecosystem. Master these, and you will have a great, organic foundation for 2★ maps and beyond.
+This collection organizes our baseline into five distinct categories. Master these, and you will have a great, organic foundation for 2★ maps and beyond.
 
 ---
 
