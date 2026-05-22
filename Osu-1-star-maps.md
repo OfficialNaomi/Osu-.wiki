@@ -63,7 +63,7 @@ Reading is about visual stillness. These maps feature a low Approach Rate (AR), 
 Finger control keeps our hands versatile and free. Instead of mindlessly mashing a single key, this element introduces unexpected pauses, off-beats, and strict timing windows (high OD). This teaches your fingers how to cooperate smoothly, adapt to shifts in melody, and prevent hand locking.
 
 *   **[Natsume Itsuki - Miniascape [Normal]](https://osu.ppy.sh/beatmapsets/1509856#osu/3142648) (1.64★ | OD4.5)** — Features an exceptionally strict timing window. A beautiful, unyielding check on your physical accuracy. [🎥]()
-*   **[Joji - Glimpse of Us](https://osu.ppy.sh/beatmapsets/1509856#/3137229) (1.65★ | 85 BPM)** — A triplet-heavy piano ballad that requires expressive, deliberate pauses in your tapping. [🎥]()
+*   **[Joji - Glimpse of Us](https://osu.ppy.sh/beatmapsets/1786642#osu/3670300) (1.64★ | 85 BPM)** — A triplet-heavy piano ballad that requires expressive, deliberate pauses in your tapping. [🎥]()
 *   **[Zedd, Grey - Adrenaline](https://osu.ppy.sh/beatmapsets/1786642#/3670300) (1.68★ | 128 BPM)** — Syncopated electronic rhythms that teach your fingers how to strike confidently on the upbeats. [🎥]()
 *   **[Hello Sleepwalkers - Goya no Machiawase](https://osu.ppy.sh/beatmapsets/1826534#/3758329) (1.9★ | 189 BPM)** — Intricate rock instrumentation that trains you to shift your tapping focus between the guitar and drum layers. [🎥]()
 *   **[ANGUISH, POCHTISCHASTLIV & ily - Glaza](https://osu.ppy.sh/beatmapsets/2297481#/4908790) (1.91★ | 194 BPM)** — A fast-paced stamina sprint designed to build coordination and prevent finger-locking at high speeds. [🎥]()
