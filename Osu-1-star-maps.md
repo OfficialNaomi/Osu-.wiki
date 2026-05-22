@@ -68,7 +68,7 @@ Finger control keeps our hands versatile and free. Instead of mindlessly mashing
 *   **[Hello Sleepwalkers - Goya no Machiawase](https://osu.ppy.sh/beatmapsets/143244#osu/356403) (1.89★ | 189 BPM)** — Intricate rock instrumentation that trains you to shift your tapping focus between the guitar and drum layers. [🎥]()
 *   **[ANGUISH, POCHTISCHASTLIV & ily - Glaza](https://osu.ppy.sh/beatmapsets/2195963#osu/4646816) (1.91★ | 194 BPM)** — A fast-paced stamina sprint designed to build coordination and prevent finger-locking at high speeds. [🎥]()
 *   **[Kito Akari - Toumei na Yume [Teages' Normal]](https://osu.ppy.sh/beatmapsets/2252613#osu/4944687) (1.96★ | OD4)** — High OD paired with shifting touch intervals to develop independent finger execution. [🎥]()
-*   **[DIALOGUE+ - Jinsei Easy? [LV.1 Winnie's Easy]](https://osu.ppy.sh/beatmapsets/2253247#/4794296) (1.89★ | 138 BPM)** — Playful off-beat transitions that force dynamic, conscious finger adjustments. [🎥]()
+*   **[DIALOGUE+ - Jinsei Easy? [LV.1 Winnie's Easy]](https://osu.ppy.sh/beatmapsets/1507979#osu/3130107) (1.88★ | 138 BPM)** — Playful off-beat transitions that force dynamic, conscious finger adjustments. [🎥]()
 *   **[Cass2 - Gravity Falls Theme Song - 16 Bit Mix [Normal]](https://osu.ppy.sh/beatmapsets/748072#/1666068) (1.92★ | AR5 | OD4)** — High star rating sprint with a brisk approach rate and an tight timing window. [🎥]()
 *   **[philo - Sensei ni Itchao [Easy]](https://osu.ppy.sh/beatmapsets/2304116#/5049434) (1.53★)** — Unconventional phrasing designed to disrupt routine clicking habits. [🎥]()
 *   **[HOYO-MiX feat. Robin - Had I Not Seen the Sun](https://osu.ppy.sh/beatmapsets/2244748#/4779301) (1.97★)** — Lyrical slow sections that require deep, intentional hand coordination. [🎥]()
