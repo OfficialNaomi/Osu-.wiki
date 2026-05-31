@@ -14,7 +14,7 @@ This collection organizes our baseline into five distinct categories. Master the
 These maps feature clean, unyielding tempos with zero visual clutter. They act exactly like a natural pulse or a steady heartbeat, teaching your mind to lock onto the true downbeats of the music instead of panic-clicking the approach circles. This is the ground everything else grows from—cultivating high accuracy (Acc) and consistent 300s.
 
 *   **[dj TAKA - quaver [Akitoshi's Beginner]](https://osu.ppy.sh/beatmapsets/873811#/1854032)** (1.38★ | 186 BPM) — Energetic tempo that lets you practice moving quickly with comfortable room for error. [🎥]()
-*   **[AcesToAces - Memory Lane](https://osu.ppy.sh/beatmapsets/888887#osu/1857981) (1.67★ | 128 BPM)** — A steady, bouncy electronic pulse for consistent timing. [🎥]()
+*   **[AcesToAces - Memory Lane](https://osu.ppy.sh/beatmapsets/888887#osu/1857981) (1.67★ | 128 BPM)** — A steady, bouncy electronic pulse for consistent timing. [🎥](https://youtu.be/AoOkp2629Lo)
 *   **[xi - FREEDOM DiVE [Asteroid]](https://osu.ppy.sh/beatmapsets/147210#osu/750791) (1.41★ | 222 BPM)** — A high-speed precision metronome to test your internal tempo. [🎥]()
 *   **[Hechizeros Band x Koji Kondo - El Sonidito](https://osu.ppy.sh/beatmapsets/2253247#osu/4794296) (1.93★ | 187.5 BPM)** — High-speed rhythmic stability that tests how calm you can stay when the tempo rises. [🎥]()
 *   **[Brad Breeck - Gravity Falls Theme](https://osu.ppy.sh/beatmapsets/293039#osu/659730) (1.84★ | 165.8 BPM)** — A short, intuitive rhythm sprint that relies on your natural musical memory. [🎥]()
