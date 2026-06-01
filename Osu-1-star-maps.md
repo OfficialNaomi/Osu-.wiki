@@ -17,7 +17,7 @@ These maps feature clean, unyielding tempos with zero visual clutter. They act e
 *   **[AcesToAces - Memory Lane](https://osu.ppy.sh/beatmapsets/888887#osu/1857981) (1.67★ | 128 BPM)** — A steady, bouncy electronic pulse for consistent timing. [🎥](https://youtu.be/oT8gke3_fW8)
 *   **[xi - FREEDOM DiVE [Asteroid]](https://osu.ppy.sh/beatmapsets/147210#osu/750791) (1.41★ | 222 BPM)** — A high-speed precision metronome to test your internal tempo. [🎥](https://youtu.be/QuqDL_44G7o)
 *   **[Hechizeros Band x Koji Kondo - El Sonidito](https://osu.ppy.sh/beatmapsets/2253247#osu/4794296) (1.93★ | 187.5 BPM)** — High-speed rhythmic stability that tests how calm you can stay when the tempo rises. [🎥](https://youtu.be/G6iqdVu62hU)
-*   **[Brad Breeck - Gravity Falls Theme](https://osu.ppy.sh/beatmapsets/293039#osu/659730) (1.84★ | 165.8 BPM)** — A short, intuitive rhythm sprint that relies on your natural musical memory. [🎥]()
+*   **[Brad Breeck - Gravity Falls Theme](https://osu.ppy.sh/beatmapsets/293039#osu/659730) (1.84★ | 165.8 BPM)** — A short, intuitive rhythm sprint that relies on your natural musical memory. [🎥](https://youtu.be/1FDyn7D5-Po)
 *   **[Cass2 - Gravity Falls Theme 18 Bit](https://osu.ppy.sh/beatmapsets/748072#/1666068) (1.91★ | 165 BPM)** — Another crisp acoustic timing run with a fresh layout. [🎥]()
 *   **[Niko - Night of Fire](https://osu.ppy.sh/beatmapsets/1077794#/2255355) (1.69★ | 156 BPM)** — Unforgiving Eurobeat pacing that leaves no room for hesitation. [🎥]()
 *   **[HoneyWorks - Akatsuki Zukuyo](https://osu.ppy.sh/beatmapsets/351280#osu/777702) (1.97★ | 180 BPM)** — Relentless, driving J-Pop drum patterns. [🎥]()
