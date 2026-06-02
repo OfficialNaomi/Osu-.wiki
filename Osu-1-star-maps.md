@@ -63,6 +63,7 @@ Reading is about visual stillness. These maps feature a low Approach Rate (AR), 
 ### 5. [[Finger Control | ⌨️ Element 5: Wind (Finger Control & Alternating)]]
 Finger control keeps our hands versatile and free. Instead of mindlessly mashing a single key, this element introduces unexpected pauses, off-beats, and strict timing windows (high OD). This teaches your fingers how to cooperate smoothly, adapt to shifts in melody, and prevent hand locking.
 
+*   **[JEM777 - SilentNight [TheShadow's Normal]](https://osu.ppy.sh/beatmapsets/2465971#osu/5399104)** (1.69★ | 100 BPM) — Sidequest Hidden Gem. Features an active pattern with two separate circles, fast sliders, and essential double-tapping patterns. [🎥]()
 *   **[Natsume Itsuki - Miniascape [Normal]](https://osu.ppy.sh/beatmapsets/1509856#osu/3142648) (1.64★ | OD4.5)** — Features an exceptionally strict timing window. A beautiful, unyielding check on your physical accuracy. [🎥]()
 *   **[Joji - Glimpse of Us](https://osu.ppy.sh/beatmapsets/1786642#osu/3670300) (1.64★ | 85 BPM)** — A triplet-heavy piano ballad that requires expressive, deliberate pauses in your tapping. [🎥]()
 *   **[Zedd, Grey - Adrenaline](https://osu.ppy.sh/beatmapsets/2008013#osu/4183319) (1.68★ | 128 BPM)** — Syncopated electronic rhythms that teach your fingers how to strike confidently on the upbeats. [🎥]()
