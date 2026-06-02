@@ -42,6 +42,7 @@ Where branches are sharp and sudden, water is smooth and continuous. This elemen
 *   **[Lamp - For Lovers [sapphic normal]](https://osu.ppy.sh/beatmapsets/2256815#osu/4804518) (1.62★ | 44.35 BPM)** — Soft Bossa Nova phrasing that requires smooth, unhurried trailing control. [🎥]()
 *   **[Meng Wei Dong - Da Feng Che (Remix)](https://osu.ppy.sh/beatmapsets/2396698#osu/5197778) (1.63★ | 151 BPM)** — Rolling, creative circular sliders that teach you how to follow curved paths. [🎥]()
 *   **[Carly Rae Jepsen - I Really Like You](https://osu.ppy.sh/beatmapsets/326748#/862001) (1.74★ | 120 BPM)** — Fluid pop phrasing that favors steady tracking over sudden jumps. [🎥]()
+*   **[Ogura Yui - Honey Come!!](https://osu.ppy.sh/beatmapsets/374144#osu/824528) (1.78★)** — Melodic J-Pop flow with looping, rhythmic slider paths. [🎥]()
 *   **[cYsmix - Escapism](https://osu.ppy.sh/beatmapsets/801862#osu/1722270) (1.52★)** & **[Maniac](https://osu.ppy.sh/beatmapsets/361175#osu/794153) (1.65★)** — Pristine, textbook slider mapping to master tracking slider ticks smoothly. [🎥]()
 *   **[Carly Rae Jepsen - Call Me Maybe Nightcore](https://osu.ppy.sh/beatmapsets/56071#osu/172736) (1.61★)** — Intuitive pop flow that lines up perfectly with the natural cadence of the vocals. [🎥]()
 *   **[eufonius - Kimi ni Aeta kara [Sellenite's Easy]](https://osu.ppy.sh/beatmapsets/180915#osu/440933) (1.58★ | 85 BPM)** — Calm, elongated slider tracks that develop consistent pacing control. [🎥]()
